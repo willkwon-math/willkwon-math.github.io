@@ -27,7 +27,7 @@ Here is my [CV](https://willkwon-math.github.io/assets/files/CV_HKwon.pdf).
 
 ## Research Interests
 
-I am someone who seeks to understand why certain objects, embraced by our world, exist from a mathematical perspective. My research is driven by questions of existence, uniqueness, regularity, and instability of mathematical structures, particularly in the analysis of partial differential equations and related fields.
+I am someone who seeks to understand why certain objects, embraced by our world, exist from a mathematical perspective. Why certain object exists? Do we have a good language to describe such physical phenomenon by mathematical language? How this machinary works? I am trying to answer those questions by showing existence, uniqueness, regularity, and instability of mathematical structures, particularly in the analysis of partial differential equations and related fields.
  
 - Partial Differential Equations (elliptic/parabolic PDEs, Fluid equations, and Kinetic Equations)
 - Harmonic Analysis (real-variable methods)
