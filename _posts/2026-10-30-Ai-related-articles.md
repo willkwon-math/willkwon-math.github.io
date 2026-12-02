@@ -10,3 +10,4 @@ I think it is worth for collecting documents regarding issues on AI.
 
 - [Stop Automating Peer Review Without Rigorous Evaluation](https://arxiv.org/abs/2605.03202)
 - [The mathematical sciences in an AI-enabled world](https://www.acadmathsci.org.uk/wp-content/uploads/2026/10/Mathematical_Sciences_AI_AcadMathsSci_Oct2026_preprint_final.docx.pdf)
+- [Unnatural Mathematics](https://www.lrb.co.uk/blog/2026/december/unnatural-maths)
