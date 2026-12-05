@@ -17,6 +17,7 @@ use_math: true
   - [Tau Ceti](https://github.com/TauCetiProject/TauCeti)
   - [Landau Damping](https://github.com/Jacob24876/LandauDamping-Public)
   - [Formalising Linear Elliptic PDE Theory in Lean 4](https://arxiv.org/abs/2609.32561)
+  - [Lean Finder](https://huggingface.co/spaces/delta-lab-ai/Lean-Finder)
   - [Hexagon Math](https://hexagonmath.org/)
   - [Guide to using Lean](https://mathematics-explained.com/lean)
 
