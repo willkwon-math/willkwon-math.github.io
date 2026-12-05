@@ -21,6 +21,7 @@ use_math: true
   - [Lean Finder](https://huggingface.co/spaces/delta-lab-ai/Lean-Finder)
   - [Hexagon Math](https://hexagonmath.org/)
   - [Guide to using Lean](https://mathematics-explained.com/lean)
+  - [Mathematics in Lean](https://leanprover-community.github.io/mathematics_in_lean/)
 
 - Others
   - [CVGMT](https://cvgmt.sns.it)
