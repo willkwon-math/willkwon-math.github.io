@@ -2,7 +2,7 @@
 layout: post
 comments: true
 use_math: true
-title: "Some theorems I like"
+title: "Theorems I liked"
 date:   2026-12-07 10:00:40 
 ---
 
