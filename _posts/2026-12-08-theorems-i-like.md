@@ -8,7 +8,7 @@ date:   2026-12-07 10:00:40
 
  
 
-As I have studied mathematics since 2013, there are many theorems that I like. I feel it is good to share some of those thoughts and show that there is more to mathematics than class materials. All of those are related to this course, and you could learn some of them by yourself or by taking the Directed Reading Program.
+Since 2013, when I got into the college, there are many theorems that I like. I feel it is good to share some of those thoughts and show that there is more to mathematics than class materials. All of those are related to this course, and you could learn some of them by yourself or by taking the Directed Reading Program.
 
 
 ## 1. Arithmetic progression and Primes
