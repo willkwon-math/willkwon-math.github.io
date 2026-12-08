@@ -12,10 +12,11 @@ As I have studied mathematics since 2013, there are many theorems that I like. I
 
 
 ## 1. Arithmetic progression and Primes
-
+<div>
 About 2300 years ago, Euclid proved that there are infinitely many prime numbers. The proof is not that difficult. Suppose that $$\mathbb{P}=\{p_1,\dots,p_N\}$$ is the set of prime numbers. Define $$M=p_1\cdots P_N+1$$. Then $$M$$ is not divisible by any numbers in $$\mathbb{P}$$. So $$M$$ is prime, a contradiction. Hence $$\mathbb{P}$$ is infinite. We know that primes are of the form $$10n+1$$, $$10n+3$$, $$10n+7$$, and $$10n+9$$. One can use elementary number theory to show that there are infinitely many primes of the form $$10n+1$$ and $$10n+9$$.
-
+ 
 Still, there is a possibility that $$10n+3$$ and $$10n+7$$ might have finitely many terms, but other terms may have infinitely many primes.
+</div>
 
 > **Question 1.** Do we have infinitely many primes of the form $$10n+3$$ and $$10n+7$$?
 
