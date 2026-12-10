@@ -12,3 +12,4 @@ I think it is worth for collecting documents regarding issues on AI.
 - [The mathematical sciences in an AI-enabled world](https://www.acadmathsci.org.uk/wp-content/uploads/2026/10/Mathematical_Sciences_AI_AcadMathsSci_Oct2026_preprint_final.docx.pdf)
 - [Unnatural Mathematics](https://www.lrb.co.uk/blog/2026/december/unnatural-maths)
 - [David Bessis](https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy)
+- [Out of artificial paradises](https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/)
