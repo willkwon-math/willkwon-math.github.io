@@ -13,3 +13,4 @@ I think it is worth for collecting documents regarding issues on AI.
 - [Unnatural Mathematics](https://www.lrb.co.uk/blog/2026/december/unnatural-maths)
 - [David Bessis](https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy)
 - [Out of artificial paradises](https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/)
+- [The Edens garden of mathematicians](https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/)
