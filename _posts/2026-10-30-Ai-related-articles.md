@@ -15,4 +15,4 @@ I think it is worth for collecting documents regarding issues on AI.
 - [Out of artificial paradises](https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/)
 - [The Edens garden of mathematicians](https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/)
 - [Big AI-Based Mathematics and the Redistribution of Epistemic Labor](https://journals.sagepub.com/doi/10.1177/03063127261482050)
-- [The future of math](https://galoisrepresentations.org/2026/12/12/the-future-of-math/)
+- [The future of math](https://galoisrepresentations.org/2026/12/12/the-future-of-math/) , comments are quite useful
