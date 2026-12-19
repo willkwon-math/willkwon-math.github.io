@@ -2,7 +2,7 @@
 layout: post
 comments: true
 use_math: true
-title:  "AI related documents"
+title:  "AI (or math society) related documents"
 date:   2026-10-30 10:00:40 
 ---
 
@@ -16,3 +16,4 @@ I think it is worth for collecting documents regarding issues on AI.
 - [The Edens garden of mathematicians](https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/)
 - [Big AI-Based Mathematics and the Redistribution of Epistemic Labor](https://journals.sagepub.com/doi/10.1177/03063127261482050)
 - [The future of math](https://galoisrepresentations.org/2026/12/12/the-future-of-math/) , comments are quite useful
+- [Mathematics and the Glass Bead Game](https://www.ams.org/journals/notices/202701/noti3434/noti3434.html)
