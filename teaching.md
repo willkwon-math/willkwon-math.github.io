@@ -3,6 +3,7 @@ layout: ordinary
 use_math: true 
 ---
 ## At Brown (2022-Present) as a TA and instructor
+- Spring 2027 - APMA 0365 Applied Partial Differential Equation (Prof. Yan Guo)
 - Fall 2026 - APMA 0365 Applied Partial Differential Equation (Prof. Yan Guo)
 - Spring 2026 - APMA 0360 Applied Partial Differential Equation (Dr. Ryan Creedon)
 - Fall 2025 - APMA 0360 Applied Partial Differential Equation (Prof. Yan Guo)
